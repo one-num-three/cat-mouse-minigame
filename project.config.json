@@ -1,0 +1,16 @@
+{
+  "minigameRoot": "./",
+  "setting": {
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true
+  },
+  "compileType": "game",
+  "appid": "wx1234567890abcdef",
+  "projectname": "cat-mouse-minigame",
+  "description": "猫鼠游戏 - 微信小游戏版",
+  "simulatorType": "wechat",
+  "simulatorPluginLibVersion": {},
+  "condition": {}
+}
